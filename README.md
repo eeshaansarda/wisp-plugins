@@ -1,6 +1,6 @@
 # The wisp list
 
-The plugins [wisp](https://github.com/eeshaansarda/wisp) finds by name: `plugin install timers`.
+The plugins [wisp](https://github.com/eeshaansarda/wisp) finds by name: `plugin install <id>`.
 Each is built by this repository's CI from the source it is pinned to here, checked by wisp itself, and published with its SHA-256; wisp keeps a listed plugin only if it is byte for byte the file this list vouches for.
 How wisp runs plugins, what they may ask for and what no plugin may ever do: [docs/plugins.md](https://github.com/eeshaansarda/wisp/blob/main/docs/plugins.md).
 
