@@ -4,7 +4,3 @@
 # The wisp whose `wisp plugin check` every plugin must pass.
 [wisp]
 source = "github:eeshaansarda/wisp@86c813d12be58d9ae66b899f1c77d12684a8a0e4"
-
-[[plugin]]
-id = "timers"
-source = "github:eeshaansarda/wisp@86c813d12be58d9ae66b899f1c77d12684a8a0e4#plugins/timers"
